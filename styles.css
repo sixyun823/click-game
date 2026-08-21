@@ -1,0 +1,49 @@
+body {
+  text-align: center;
+  background-color: #212121;
+  color: #bfbfbf;
+  margin: 0;
+  padding: 40px;
+}
+
+#title {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+#timer,
+#score {
+  font-size: 24px;
+  margin: 10px;
+}
+
+#message {
+  font-size: 20px;
+  margin: 30px;
+}
+
+#message.high-score {
+  color: #E0E000;
+}
+
+#button {
+  width: 200px;
+  height: 80px;
+  font-size: 24px;
+  color: #212121;
+  background-color: #bfbfbf;
+  border: none;
+  border-radius: 10px;
+}
+
+#button:hover {
+  transform: scale(1.05);
+}
+
+#button:active {
+  transform: scale(0.95);
+}
+
+#button:disabled {
+  color: #969696;
+}
